@@ -2,7 +2,7 @@
 $host = "sql208.infinityfree.com"; 
 $dbname = "if0_43417739_prevencion_bullying";
 $user = "if0_43417739";
-$password = "AptqVCw2wD";
+$password = "********";
 
 try {
     $pdo = new PDO("mysql:host=$host;dbname=$dbname;charset=utf8mb4", $user, $password, [
