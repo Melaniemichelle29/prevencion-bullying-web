@@ -1,31 +1,238 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
 body {
-    margin:0;
-    font-family: Arial,sans-serif;
+    font-family: 'Poppins', Arial, sans-serif;
+    background: linear-gradient(180deg, #f4effa 0%, #fbf9fe 100%);
+    color: #3d2e4c;
     line-height: 1.6;
-    color: #292929;
-    background: #f7f4f8;
 }
+
+/* ENCABEZADO */
 header {
-    background: #8e246f;
-    color: white;
+    background: linear-gradient(135deg, #6b4694, #9b72c7);
+    color: #fff;
     text-align: center;
-    padding: 28px 16px;
+    padding: 35px 20px;
+    border-bottom: 5px solid #e0c8f7;
+    box-shadow: 0 4px 15px rgba(92, 56, 133, 0.2);
 }
+
+header h1 { font-size: 28px; margin-bottom: 8px; }
+header h1 strong { display: block; font-size: 35px; color: #f3e5ff; }
+header p { font-size: 16px; color: #f4ebfc; }
+
+/* IMÁGENES */
+img {
+    display: block;
+    width: 100%;
+    max-width: 300px;
+    margin: 16px auto;
+    border-radius: 14px;
+    box-shadow: 0 5px 15px rgba(80, 50, 110, 0.14);
+}
+
+header img {
+    max-width: 230px;
+    border: 4px solid rgba(255, 255, 255, 0.35);
+}
+
+/* CONTENEDOR Y TARJETAS */
 main {
-    max-width: 850px;
-    margin: 24px auto;
-    padding: 0 16px;
+    width: 90%;
+    max-width: 920px;
+    margin: 35px auto;
 }
-section {
-    background: while;
-    padding: 18px;
-    margin-top: 18px;
+
+section, aside, .slogan {
+    background: #fff;
+    padding: 26px 28px;
+    margin-bottom: 25px;
+    border-radius: 16px;
+    border: 1px solid #e7daf3;
+    box-shadow: 0 6px 20px rgba(100, 70, 130, 0.07);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+section:hover, aside:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 25px rgba(100, 70, 130, 0.12);
+}
+
+/* BLOQUES DESTACADOS */
+.slogan, aside.ayuda, .conclusion, .mensaje-gracias {
+    background: linear-gradient(135deg, #f3e8fd, #e6d3fa);
+    border-color: #cbb0e8;
+}
+
+.slogan, .conclusion, .mensaje-gracias { text-align: center; }
+.slogan { border-left: 6px solid #764ba2; font-weight: 600; color: #533375; font-size: 18px; }
+aside.ayuda { border-left: 8px solid #764ba2; }
+
+/* TEXTOS Y LISTAS */
+h2 {
+    color: #6a4394;
+    font-size: 22px;
+    margin-bottom: 14px;
+    padding-bottom: 6px;
+    border-bottom: 2px solid #efe6f8;
+}
+
+h3, h4 { color: #5d3a82; font-size: 19px; margin-bottom: 10px; }
+p { margin-bottom: 12px; font-size: 15.5px; }
+a { color: #764ba2; font-weight: 600; text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+.daño-victima, .daño-agresor {
+    background: #faf7fd;
+    padding: 18px 22px 18px 36px;
+    border-radius: 12px;
+    border-left: 5px solid #9b72c7;
+    margin-top: 14px;
+}
+
+.daño-agresor { border-left-color: #b892df; }
+.daño-victima h3, .daño-agresor h3 { font-size: 18px; border: none; margin-left: -14px; }
+li { margin-bottom: 8px; }
+li::marker { color: #8458b3; font-weight: bold; }
+
+/* TABLAS */
+table { width: 100%; border-collapse: collapse; margin: 18px 0; }
+th { background: #cbb5e2; color: #49345f; padding: 12px; }
+td { padding: 10px; border: 1px solid #e2d5ed; text-align: center; }
+tr:nth-child(even) { background: #f4eef9; }
+
+/* FORMULARIOS Y ENCUESTA */
+form {
+    background: #faf7fd;
+    padding: 24px;
+    border: 1px solid #e2d2f2;
+    border-radius: 16px;
+}
+
+fieldset {
+    border: 1px solid #cbb5e2;
     border-radius: 10px;
+    padding: 15px;
+    margin-bottom: 18px;
+    background: #fff;
 }
-h2 {color: #8e246f}
-a {color: #7a1d61; font-weight: bold;}
+
+legend { color: #76539b; font-weight: bold; padding: 0 8px; }
+
+.pregunta, .encuesta, form p {
+    background: #fff;
+    padding: 12px 16px;
+    margin: 16px 0 10px;
+    border-radius: 10px;
+    border-left: 4px solid #8c62b8;
+    font-weight: 600;
+}
+
+/* OPCIONES DE RESPUESTA UNIFICADAS */
+label {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: #ffffff;
+    border: 2px solid #d5bfe9;
+    border-radius: 12px;
+    padding: 8px 18px;
+    margin: 5px 10px 10px 0;
+    font-size: 15px;
+    font-weight: 500;
+    color: #4d3963;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+label:hover {
+    background: #f3e8fd;
+    border-color: #9b72c7;
+}
+
+input[type="radio"],
+input[type="checkbox"] {
+    accent-color: #764ba2;
+    transform: scale(1.2);
+    margin: 0;
+    cursor: pointer;
+}
+
+label:has(input:checked),
+input[type="radio"]:checked + label,
+input[type="checkbox"]:checked + label {
+    background: #764ba2;
+    color: #ffffff;
+    border-color: #764ba2;
+    font-weight: 600;
+}
+
+/* CAMPOS DE TEXTO */
+form label[for="fname"], form label[for="nombre"], form label[for="grupo"], form label[for="mensaje"] {
+    display: block;
+    background: none;
+    border: none;
+    padding: 0;
+    font-weight: 600;
+    color: #5d3a82;
+}
+
+input[type="text"], input[type="email"], input[type="number"], textarea, select {
+    width: 100%;
+    padding: 11px 14px;
+    margin: 6px 0 14px;
+    border: 2px solid #d5bfe9;
+    border-radius: 10px;
+    font-family: inherit;
+    font-size: 15px;
+}
+
+input:focus, textarea:focus, select:focus {
+    outline: none;
+    border-color: #764ba2;
+    box-shadow: 0 0 0 3px rgba(118, 75, 162, 0.15);
+}
+
+button, input[type="submit"] {
+    background: linear-gradient(135deg, #764ba2, #9b72c7);
+    color: #fff;
+    border: none;
+    border-radius: 10px;
+    padding: 12px 26px;
+    margin-top: 8px;
+    cursor: pointer;
+    font-family: inherit;
+    font-size: 15.5px;
+    font-weight: 600;
+    box-shadow: 0 4px 12px rgba(118, 75, 162, 0.25);
+    transition: 0.2s;
+}
+
+button:hover, input[type="submit"]:hover {
+    background: linear-gradient(135deg, #623b8a, #875db5);
+    transform: translateY(-2px);
+}
+
+/* PIE DE PÁGINA Y MÓVIL */
 footer {
+    background: #5d3a82;
+    color: #f3e8fd;
     text-align: center;
-    padding: 18px;
-    background: #ece5ed;
+    padding: 22px 15px;
+    margin-top: 35px;
+    font-size: 14px;
+}
+
+@media (max-width: 600px) {
+    main { width: 94%; }
+    header h1 { font-size: 22px; }
+    header h1 strong { font-size: 27px; }
+    section, aside, form { padding: 18px; }
+    fieldset label, button, input[type="submit"] { display: block; width: 100%; }
 }
