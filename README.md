@@ -11,8 +11,8 @@ Anayram Castellanos Rojas — Rol: Frontend / UI Designer
 Melanie Michelle Becerra Blanco — Rol: Base de Datos / QA Tester
 Grupo y Turno: 5º Semestre - Grupo F
 Profesora: Dunia Luna Martínez
-Enlace al Repositorio en GitHub: [https://github.com/Melaniemichelle29/prevencion-bullying-web]
-Enlace al Sitio Web Publicado: (https://github.com/Melaniemichelle29/prevencion-bullying-web)
+Enlace al Repositorio en GitHub: https://github.com/Melaniemichelle29/prevencion-bullying-web
+Enlace al Sitio Web Publicado: https://becerra-melanie.infinityfreeapp.com/index.php
 ---
 🎯 2. Descripción General y Propósito del Sitio
 2.1 ¿Qué es este sitio web?
