@@ -160,4 +160,4 @@ git push origin main
 ---
 
 ## 📝 10. Conclusiones
-La documentación técnica estructurada respalda la trazabilidad, seguridad y despliegue funcional del proyecto web "ROMPER EL SILENCIO" en un entorno de producción real, integrando validación en doble capa y persistencia segura en MySQL mediante PDO.
+El desarrollo de "ROMPER EL SILENCIO" nos permitió aplicar los conocimientos adquiridos durante la materia mediante la creación de una plataforma web enfocada en informar y prevenir el bullying. Además, fortalecimos nuestras habilidades en programación, bases de datos y seguridad web, creando una herramienta que busca fomentar el respeto y una mejor convivencia escolar.
